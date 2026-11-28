@@ -5,6 +5,8 @@ docker_enable_ipv6: false
 docker_daemon_options:
   data-root: "/var/lib/docker"
   log-driver: "json-file"
+  # enable prometheus metrics, see https://docs.docker.com/engine/daemon/prometheus/
+  metrics-addr: "127.0.0.1:9323"
   log-opts:
     max-size: "100m"
     max-file: "3"
